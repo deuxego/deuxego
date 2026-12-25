@@ -23,7 +23,7 @@ I wrote the first versions of Gasless Wallet and Tronergy by hand. I built the n
 
 ## Help with other people's projects
 
-- In **[Open Mercato](https://github.com/open-mercato/open-mercato/issues/1083)**, the customer portal reset on every click. I found the cause and suggested a fix. The maintainer built it and released it.
+- In **[Open Mercato](https://github.com/open-mercato/open-mercato/issues/1083)**, the customer portal reset every time someone opened another page. I found the cause and suggested a fix. The maintainer built it and released it.
 - In **[Vultisig](https://github.com/vultisig/vultisig-sdk/pull/2735)**, an open source crypto wallet, the fee shown before sending was too high. I checked it against the live network and sent a fix. It's waiting for review.
 
 I work full-stack in TypeScript: React Native and Expo for iOS, React and Next.js for the web, Node.js, NestJS and PostgreSQL for the server, and Telegram Mini Apps. Most of my work so far is in payments.
