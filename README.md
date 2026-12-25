@@ -5,7 +5,7 @@
 
 I'm Vladyslav Prytula, a product engineer and React Native developer in Bratislava, Slovakia. I build apps and finish them. I've done it three times, and you can open all three today.
 
-Bring me an idea, a product that got stuck, or work your team still does by hand.
+Bring me an idea, a product that got stuck, or a team that needs one more developer.
 
 I'm free from January 2027, for a project or a job in a small team. [See my work](https://deuxego.github.io/), [book a 15-minute call](https://cal.com/vladyslav-sfnxbc/15min) or write to me by [email](mailto:vladprytula.work@gmail.com), on [Telegram](https://t.me/vladprytula_work) or on [LinkedIn](https://www.linkedin.com/in/vladyslav-prytula-dev/).
 
