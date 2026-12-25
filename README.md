@@ -1,21 +1,27 @@
 # Vladyslav Prytula
 
-I’m a product engineer in Bratislava. I help founders decide what belongs in a first release, build it for web or mobile, and see how people use it.
+I'm a product engineer in Bratislava. I take a rough idea and turn it into a product people use. I do the research, the design and the code, on web and mobile.
 
-[Try three product decisions](https://deuxego.github.io/) · [Talk to me on LinkedIn](https://www.linkedin.com/in/vladyslav-prytula-dev/)
+I'm open to roles and projects. [Write to me on LinkedIn](https://www.linkedin.com/in/vladyslav-prytula-dev/) or [see my work](https://deuxego.github.io/).
 
-## Selected projects
+## Sendy
 
-**[Sendy for iOS](https://apps.apple.com/us/app/sendy-digital-dollar-wallet/id6804471167)** — People can send digital dollars without first buying a second token to pay the fee. As the sole developer, I designed the flow and built the app and backend.
+Most crypto wallets make you buy a second coin before you can send anything. In Sendy the network fee comes out of the dollars you already have.
 
-**[Tronergy](https://github.com/Tronergy/tronergy-packages)** — I compared competing services, put a live price next to the three-day low on mobile and added tracking to learn which channels led to sign-up clicks.
+I'm the sole developer. I designed the transfer flow and built the React Native app and the backend. It has been [on the App Store](https://apps.apple.com/us/app/sendy-digital-dollar-wallet/id6804471167) since December 2026.
 
-**[AcmeKit](https://www.npmjs.com/~deuxego)** — I published tools that help developers start an app, extend its dashboard and build workflows.
+## Tests for AI agents that spend money
+
+[Ten offline cases](https://github.com/Tronergy/tronergy-packages/tree/main/examples/agent-fee-cases) for an AI agent that pays network fees. In six of them the right answer is to buy nothing. You can run them against your own agent with Node.js and no wallet.
+
+## Tronergy
+
+A price means little on its own. After studying the competition, I put the live price next to its three-day low on mobile, and tracked which traffic sources led to sign-ups.
+
+The [hourly price data](https://github.com/deuxego/tronergy-energy-price) is public. You can use it from an AI assistant through MCP.
 
 ## How I work with AI
 
-I use Claude Code and Codex for implementation and review. Before an agent starts, I decide what a good result looks like and when it should stop.
+I've used AI agents for most of my development since mid-2025, mainly Claude Code and Codex. I decide what a good result looks like before an agent starts, and I review the work separately.
 
-In [ten open-source tests for a wallet assistant](https://github.com/Tronergy/tronergy-packages/tree/main/examples/agent-fee-cases), six cases call for buying nothing. A cheaper offer means very little if the quote has expired.
-
-I work in TypeScript, React, React Native, Node.js and PostgreSQL. You can also [inspect how this portfolio was built](https://github.com/deuxego/deuxego.github.io).
+Day to day that means TypeScript, React, React Native, Node.js and PostgreSQL.
