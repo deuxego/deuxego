@@ -1,6 +1,4 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/github-header-dark.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-header-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/github-header-dark.svg">
   <img src="assets/github-header-light.svg" width="100%" alt="Vladyslav Prytula">
 </picture>
