@@ -11,7 +11,7 @@ I'm open to a job as a product or founding engineer in a small team, or a projec
 
 - **[Sendy](https://apps.apple.com/us/app/sendy-digital-dollar-wallet/id6804471167)**, an iPhone wallet for digital dollars. I took it from first code to the App Store in about six months: the app, the web pages and the server. [How I built it](https://deuxego.github.io/sendy/)
 - **[Gasless Wallet](https://t.me/GaslessWalletBot)**, a dollar wallet inside Telegram. I wrote its first code in August 2024, and I still build it. If the connection breaks during a payment, the server checks what happened before it allows another try. [How it decides](https://deuxego.github.io/lost-payment/)
-- **[Tronergy](https://tronergy.io)**, a paid service that can lower the fees for sending digital dollars. I built the API, the billing, the customer dashboard, the docs and the Telegram bot. It's built on Open Mercato, and a colleague made the original website and helped with some parts. [How I built it](https://deuxego.github.io/tronergy/)
+- **[Tronergy](https://tronergy.io)**, a paid service that can lower the fees for sending digital dollars. I built the API, the billing, the customer dashboard, the docs and the Telegram bot. It's built on Open Mercato, an open source platform. [How I built it](https://deuxego.github.io/tronergy/)
 
 The code of these products is private and belongs to my employer.
 
