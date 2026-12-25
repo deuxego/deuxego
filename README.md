@@ -1,4 +1,9 @@
-# Vladyslav Prytula
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/github-header-dark.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/github-header-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-header-dark.svg">
+  <img src="assets/github-header-light.svg" width="100%" alt="Vladyslav Prytula">
+</picture>
 
 I'm a product engineer in Bratislava. I take a rough idea and turn it into a product people use. I do the research, the design and the code, on web and mobile.
 
