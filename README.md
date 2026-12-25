@@ -12,7 +12,7 @@ I'm free from January 2027, for a project or a job in a small team. [See my work
 ## Three products I built
 
 - **[Sendy](https://apps.apple.com/us/app/sendy-digital-dollar-wallet/id6804471167)** is an iPhone app for sending digital dollars, a kind of crypto. Sometimes you have $50 and can't send it, because the fee has to be paid in another currency. In Sendy the fee can come out of the same dollars. It went from first code to the App Store in about six months. [How I built it](https://deuxego.github.io/sendy/)
-- **[Gasless Wallet](https://t.me/GaslessWalletBot)** is a Telegram Mini App for sending digital dollars, with nothing to install. If the connection drops, it checks what happened to the first payment before you can pay again. [How it avoids paying twice](https://deuxego.github.io/lost-payment/)
+- **[Gasless Wallet](https://t.me/GaslessWalletBot)** is a Telegram Mini App for sending digital dollars, with nothing to install. It shows the fee first and then every step until the money arrives. [How I built it](https://deuxego.github.io/gasless/)
 - **[Tronergy](https://tronergy.io)** is a paid service that can lower the fees for companies that send digital dollars. I built every version of it: the first by hand, the next with AI agents. [How I built it](https://deuxego.github.io/tronergy/)
 
 The code belongs to XPAID, where I built them, so you won't find it here.
