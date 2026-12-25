@@ -3,7 +3,7 @@
   <img src="assets/github-header-light.svg" width="100%" alt="Vladyslav Prytula">
 </picture>
 
-I'm a product engineer in Bratislava. I built three payment products at XPAID, and all three are live.
+I can build your whole product: the app, the server and the release. I've done it three times at XPAID, and all three payment products are live.
 
 I'm open to a job as a product or founding engineer in a small team, or a project. [See my work](https://deuxego.github.io/), [book a 15-minute call](https://cal.com/vladyslav-sfnxbc/15min) or write to me by [email](mailto:vladprytula.work@gmail.com), on [Telegram](https://t.me/vladprytula_work) or on [LinkedIn](https://www.linkedin.com/in/vladyslav-prytula-dev/).
 
@@ -17,7 +17,7 @@ The code is private and belongs to my employer.
 
 ## How I work
 
-AI agents write most of my code, and they can't loosen the checks. One of them tried, so now a change that touches both the product and the tools that check it is refused. The closer a change is to money, the more it has to pass. [How I keep AI mistakes out of payment apps](https://deuxego.github.io/ai-agents/)
+AI agents write most of my code, and they can't loosen the checks. One of them tried, so now a change that touches both the product and the tools that check it is refused. The closer a change is to money, the more it has to pass. [How I check AI's work on payment apps](https://deuxego.github.io/ai-agents/)
 
 I mostly use React Native, React, TypeScript, Node.js and PostgreSQL.
 
