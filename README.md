@@ -3,23 +3,21 @@
   <img src="assets/github-header-light.svg" width="100%" alt="Vladyslav Prytula">
 </picture>
 
-I'm Vladyslav Prytula, a product engineer and React Native developer in Bratislava, Slovakia. I build apps and finish them. I've done it three times, and you can open all three today.
+I'm Vladyslav Prytula, a product engineer and React Native developer in Bratislava, Slovakia. I build whole products with AI agents. My latest is on the App Store.
 
-Bring me an idea, a product that got stuck, or a team that needs one more developer.
-
-I'm free from January 2027, for a project or a job in a small team. [See my work](https://deuxego.github.io/), [book a 15-minute call](https://cal.com/vladyslav-sfnxbc/15min) or write to me by [email](mailto:vladprytula.work@gmail.com), on [Telegram](https://t.me/vladprytula_work) or on [LinkedIn](https://www.linkedin.com/in/vladyslav-prytula-dev/).
+I can build your first version, take over an existing product or join your team. I'm available from January 2027. [See my work](https://deuxego.github.io/), [book a free call](https://cal.com/vladyslav-sfnxbc/15min) or write to me by [email](mailto:vladprytula.work@gmail.com), on [Telegram](https://t.me/vladprytula_work) or on [LinkedIn](https://www.linkedin.com/in/vladyslav-prytula-dev/).
 
 ## Three products I built
 
-- **[Sendy](https://apps.apple.com/us/app/sendy-digital-dollar-wallet/id6804471167)** is an iPhone app for sending digital dollars, a kind of crypto. Sometimes you have $50 and can't send it, because the fee has to be paid in another currency. In Sendy the fee can come out of the same dollars. It went from first code to the App Store in about six months. [How I built it](https://deuxego.github.io/sendy/)
+- **[Sendy](https://apps.apple.com/us/app/sendy-digital-dollar-wallet/id6804471167)** is an iPhone app for sending digital dollars, a kind of crypto. I built the app, the web pages and the server entirely with AI agents. It went from first code to the App Store in about six months. [How I built it](https://deuxego.github.io/sendy/)
 - **[Gasless Wallet](https://t.me/GaslessWalletBot)** is a Telegram Mini App for sending digital dollars, with nothing to install. It shows the fee first and then every step until the money arrives. [How I built it](https://deuxego.github.io/gasless/)
 - **[Tronergy](https://tronergy.io)** is a paid service that can lower the fees for companies that send digital dollars. I built every version of it: the first by hand, the next with AI agents. [How I built it](https://deuxego.github.io/tronergy/)
 
 The code belongs to XPAID, where I built them, so you won't find it here.
 
-## AI writes most of my code. I answer for the result
+## How I work with AI agents
 
-I wrote the first versions of Gasless Wallet and Tronergy by hand. I built the next versions with AI agents, and Sendy entirely with them. I choose what to build, and I check it before release. Once, an AI agent failed a check, so it made the check easier to pass. Changes like that are now refused. [How I check AI's work](https://deuxego.github.io/ai-agents/)
+I give each agent a job. They write code at the same time and check each other's work, and I try the whole product before release. If an agent makes a mistake, it's my mistake, because it's my work. I wrote the first versions of Gasless Wallet and Tronergy by hand, so I know what to look for. [How I get agents to work as a team](https://deuxego.github.io/ai-agents/)
 
 ## Help with other people's projects
 
