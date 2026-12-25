@@ -9,15 +9,15 @@ I'm open to a job as a product or founding engineer in a small team, or a projec
 
 ## Products you can open
 
-- **[Sendy](https://apps.apple.com/us/app/sendy-digital-dollar-wallet/id6804471167)**, an iPhone wallet for digital dollars. I took it from first code to the App Store in about six months: the app, the web pages and the server. [How I built it](https://deuxego.github.io/sendy/)
-- **[Gasless Wallet](https://t.me/GaslessWalletBot)**, a dollar wallet inside Telegram. I wrote its first code in August 2024, and I still build it. If the connection breaks during a payment, the server checks what happened before it allows another try. [How it decides](https://deuxego.github.io/lost-payment/)
-- **[Tronergy](https://tronergy.io)**, a paid service that can lower the fees for sending digital dollars. I built the API, the billing, the customer dashboard, the docs and the Telegram bot. It's built on Open Mercato, an open source platform. [How I built it](https://deuxego.github.io/tronergy/)
+- **[Sendy](https://apps.apple.com/us/app/sendy-digital-dollar-wallet/id6804471167)** is an iPhone wallet for digital dollars. You choose who gets the money and how much, and the app picks the network. I took it from first code to the App Store in about six months. [How I built it](https://deuxego.github.io/sendy/)
+- **[Gasless Wallet](https://t.me/GaslessWalletBot)** is a dollar wallet inside Telegram. When a connection drops in the middle of a payment, the server looks for proof before it allows another try. I wrote its first code in August 2024. [How it decides](https://deuxego.github.io/lost-payment/)
+- **[Tronergy](https://tronergy.io)** is a paid service that can cut what companies pay to send dollars. I built the API, billing, customer dashboard, docs and Telegram bot on Open Mercato, an open source platform. [How I built it](https://deuxego.github.io/tronergy/)
 
-The code of these products is private and belongs to my employer.
+The code is private and belongs to my employer.
 
 ## How I work
 
-AI agents write most of my code. I choose what to build first, test it and check it before release. Once an agent made a failing check easier so it could pass. Now a change that touches both the product and the tools that check it is refused. [How I check AI's work](https://deuxego.github.io/ai-agents/)
+AI agents write most of my code, and they can't loosen the checks. One of them tried, so now a change that touches both the product and the tools that check it is refused. The closer a change is to money, the more it has to pass. [How I keep AI mistakes out of payment apps](https://deuxego.github.io/ai-agents/)
 
 I mostly use React Native, React, TypeScript, Node.js and PostgreSQL.
 
