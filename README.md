@@ -24,4 +24,4 @@ I give each agent a job. They write code at the same time and check each other's
 - In **[Open Mercato](https://github.com/open-mercato/open-mercato/issues/1083)**, the customer portal reset every time someone opened another page. I found the cause and suggested a fix. The maintainer built it and released it.
 - In **[Vultisig](https://github.com/vultisig/vultisig-sdk/pull/2735)**, an open source crypto wallet, the fee shown before sending was too high. I checked it against the live network and sent a fix. It's waiting for review.
 
-I work full-stack in TypeScript: React Native and Expo for iOS, React and Next.js for the web, Node.js, NestJS and PostgreSQL for the server, and Telegram Mini Apps. Most of my work so far is in payments.
+I work full-stack in TypeScript: React Native and Expo for iOS, React and Next.js for the web, Node.js, NestJS and PostgreSQL for the server, and Telegram Mini Apps. I build with Claude Code and Codex, and I made an MCP server so that Claude or ChatGPT can place orders in Tronergy. Most of my work so far is in payments and fintech. I can work in Bratislava or remote.
