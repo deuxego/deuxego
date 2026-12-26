@@ -5,7 +5,7 @@
 
 I'm Vladyslav Prytula, a product engineer and React Native developer in Bratislava, Slovakia. I build whole products with AI agents. My latest is on the App Store.
 
-I can build your first version, take over an existing product or join your team. I'm available from January 2027. [See my work](https://vladyslav-prytula.github.io/), [book a free call](https://cal.com/vladyslav-sfnxbc/15min) or write to me by [email](mailto:vladprytula.work@gmail.com), on [Telegram](https://t.me/vladprytula_work) or on [LinkedIn](https://www.linkedin.com/in/vladyslav-prytula-dev/).
+I can build your first version, take over an existing product or join your team. I'm available from January 2027 for a job or a freelance project, in Bratislava or remote. [See my work](https://vladyslav-prytula.github.io/), [book a free call](https://cal.com/vladyslav-sfnxbc/15min) or write to me by [email](mailto:vladprytula.work@gmail.com), on [Telegram](https://t.me/vladprytula_work) or on [LinkedIn](https://www.linkedin.com/in/vladyslav-prytula-dev/).
 
 ## Three products I built
 
@@ -24,4 +24,4 @@ I give each agent a job. They write code at the same time and check each other's
 - In **[Open Mercato](https://github.com/open-mercato/open-mercato/issues/1083)**, the customer portal reset every time someone opened another page. I found the cause and suggested a fix. The maintainer built it and released it.
 - In **[Vultisig](https://github.com/vultisig/vultisig-sdk/pull/2735)**, an open source crypto wallet, the fee shown before sending was too high. I checked it against the live network and sent a fix. It's waiting for review.
 
-I work full-stack in TypeScript: React Native and Expo for iOS, React and Next.js for the web, Node.js, NestJS and PostgreSQL for the server, and Telegram Mini Apps. I build with Claude Code and Codex, and I made an MCP server so that Claude or ChatGPT can place orders in Tronergy. Most of my work so far is in payments and fintech. I can work in Bratislava or remote.
+I work full-stack in TypeScript: React Native and Expo for iOS, React and Next.js for the web, Node.js, NestJS and PostgreSQL for the server, and Telegram Mini Apps. I build with Claude Code and Codex, and I made an MCP server so that Claude or ChatGPT can place orders in Tronergy. Most of my work so far is in payments and fintech. [More about my React Native work](https://vladyslav-prytula.github.io/react-native-developer/)
